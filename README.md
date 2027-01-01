@@ -1,3 +1,5 @@
+![Awesome AI Model & Artifact Registry Banner](assets/banner.svg)
+
 # Awesome AI Model & Artifact Registry
 
 ## Curated MLOps Model Registry, OCI Distribution & Artifact Versioning Ecosystem
