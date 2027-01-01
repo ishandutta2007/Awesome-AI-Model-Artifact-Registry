@@ -147,6 +147,16 @@ Star the repo if you find it useful!
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Model-Artifact-Registry&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Model-Artifact-Registry&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring this curated directory of AI model and artifact registries! If you found this resource helpful, please **star**, **fork**, and **share** the repository with your team and community.
+
+☕ **[Sponsor / Buy me a coffee on GitHub](https://github.com/sponsors/ishandutta2007)**
+
 - Model registries should enforce strict access controls, cryptographic signature verification, and static serialization scanning (such as SafeTensors policies) before promoting artifacts to production.
 
 - Self-hosted open-source solutions require proper storage redundancy, backup policies, and network security.
