@@ -1,133 +1,263 @@
 # Awesome-AI-Model-Artifact-Registry
 
-# Top AI Model & Artifact Registry Ecosystem
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on AI Model Registries, Artifact Versioning, OCI Model Distribution, Lineage Tracking & MLOps Governance*  
-**Last updated: January 2027**
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Model & Artifact Registries**. These tools centralize storage, versioning, metadata lineage, lifecycle stage transitions (Staging/Production), cryptographic signing, and high-speed distribution for machine learning models, LLM weights, datasets, and MCP/agent artifacts.
-
-**Examples** include JFrog AI Asset Registries, Hugging Face Hub, Weights & Biases Registry, MLflow Model Registry, Databricks Unity Catalog, AWS SageMaker Model Registry, Vertex AI Model Registry, Neptune.ai, Comet ML, and ClearML (the category leaders). 
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, OCI-compliant model packaging, Git-like large artifact versioning, automated promotion gates, and Kubernetes-native model registries — ideal for MLOps engineers, AI platform architects, and data science teams.
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-## Table of Contents
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
-
-## SaaS/Hosted Platforms
-
-- **[JFrog AI Asset Registries (Artifactory)](https://jfrog.com)**  
-  Enterprise binary and AI asset registry offering Hugging Face-compatible model repositories, security scanning, curation policies, and unified software/ML artifact governance.
-
-- **[Hugging Face Hub](https://huggingface.co)**  
-  Leading collaborative AI platform and model/dataset registry hosting hundreds of thousands of open-weight models, SafeTensors repositories, model cards, and inference endpoints.
-
-- **[Weights & Biases Registry](https://wandb.ai)**  
-  Centralized enterprise model and artifact registry connecting experiment runs, dataset lineage, evaluation benchmarks, and automated webhook promotion workflows.
-
-- **[Databricks Unity Catalog](https://databricks.com)**  
-  Unified governance solution for data and AI providing cross-workspace model registration, fine-grained RBAC, lineage tracking, and alias-based model deployment.
-
-- **[AWS SageMaker Model Registry](https://amazon.com)**  
-  Managed cloud model catalog enabling teams to version models, track training metadata, manage approval statuses, and automate CI/CD deployment pipelines on AWS.
-
-- **[Google Cloud Vertex AI Model Registry](https://google.com)**  
-  Central repository for managing the lifecycle of ML and custom foundation models on GCP with version control, alias tagging, and direct endpoint deployment.
-
-- **[Neptune.ai](https://neptune.ai)**  
-  Metadata store and model registry built for foundation model and ML teams to track massive training runs, compare checkpoints, and manage model metadata at scale.
-
-- **[Comet ML](https://comet.com)**  
-  Enterprise MLOps and LLMOps platform featuring a central model registry with version lineage, experiment comparison, production monitoring, and automated stage transitions.
-
-- **[ClearML Enterprise](https://clear.ml)**  
-  End-to-end MLOps suite combining experiment orchestration, data versioning, and a searchable model repository for hybrid and on-premises AI infrastructure.
-
-- **[Azure Machine Learning Model Registry](https://microsoft.com)**  
-  Cloud-native enterprise registry supporting cross-workspace model sharing, MLflow integration, responsible AI scorecards, and managed online/batch endpoints.
-
-## Open-Source GitHub Projects
-
-- **[MLflow Model Registry](https://github.com)**  
-  Industry-standard open-source MLOps platform providing a centralized model store, APIs, and UI for model versioning, alias management, lineage tracking, and GenAI prompt/agent registries.
-
-- **[Kubeflow Model Registry](https://github.com)**  
-  Kubernetes-native open-source metadata and artifact registry designed to bridge model experimentation and production serving across KServe, Triton, and Kubeflow Pipelines.
-
-- **[Harbor](https://github.com)**  
-  CNCF graduated open-source OCI registry supporting AI/ML model artifacts, Cosign cryptographic signing, Trivy vulnerability scanning, and multi-site replication.
-
-- **[KitOps (ModelKits)](https://github.com)**  
-  Open-source OCI-compliant packaging and versioning standard (ModelKits) that bundles model weights, datasets, code, and configurations into tamper-evident artifacts stored in any container registry.
-
-- **[CNCF ModelPack](https://github.com)**  
-  Open-source OCI artifact specification and tooling developed under Cloud Native AI to standardize packaging, distribution, and layer deduplication of large LLM weights.
-
-- **[DVC (Data Version Control)](https://github.com)**  
-  Git-native open-source versioning system for large ML models, datasets, and pipelines backed by S3, GCS, Azure Blob, or local storage with reproducible experiments.
-
-- **[LakeFS](https://github.com)**  
-  Open-source Git-like version control layer over object storage enabling atomic branching, committing, tagging, and rollback for massive training datasets and model checkpoints.
-
-- **[ClearML (Open-Source)](https://github.com)**  
-  Self-hosted open-source MLOps platform offering automatic model tracking, artifact storage, dataset versioning, and remote execution agents.
-
-- **[Aim](https://github.com)**  
-  Fast, open-source AI metadata and artifact explorer engineered to track, compare, and query thousands of training runs, checkpoints, and system metrics.
-
-- **[DagsHub](https://github.com)**  
-  Open-source-friendly MLOps platform built on Git, DVC, and MLflow providing unified hosting and visualization for code, datasets, and model registries.
-
-- **[ModelDB (Verta)](https://github.com)**  
-  Open-source machine learning model versioning, metadata, and experiment management system built to log and query model artifacts across training frameworks.
-
-- **[ZenML](https://github.com)**  
-  Extensible open-source MLOps and LLMOps framework featuring built-in artifact stores, lineage tracking, and native integrations with MLflow, AWS, GCP, and Hugging Face registries.
-
-- **[Hugging Face huggingface_hub](https://github.com)**  
-  Official open-source Python client and CLI for programmatic model downloading, uploading, commit-level versioning, and cache management.
-
-- **[Ollama Registry / Library](https://github.com)**  
-  Open-source local LLM runtime and OCI-inspired model distribution framework enabling reproducible Modelfile packaging, pulling, and self-hosted registry serving.
-
-- **[ORAS (OCI Registry As Storage)](https://github.com)**  
-  CNCF open-source CLI and SDKs for pushing, pulling, and managing arbitrary AI model weights and non-container artifacts inside standard OCI registries.
-
-- **[Pachyderm](https://github.com)**  
-  Open-source data-centric pipeline and artifact versioning platform providing immutable data lineage from raw ingestion through trained model output.
-
-### Additional Strong Open-Source Options
-
-- **[Git LFS (Large File Storage)](https://github.com)** for versioning large binary model weights and checkpoints directly inside Git repositories.
-- **[MinIO](https://github.com)** for high-performance self-hosted S3-compatible object storage backing MLflow, DVC, and Kubeflow artifact stores.
-- **[Zot Registry](https://github.com)** for a lightweight, vendor-neutral OCI-native registry ideal for storing ModelKits and LLM weights.
-- **[Sigstore Model Transparency](https://github.com)** for cryptographic signing and provenance verification of stored model artifacts.
-- **[BentoML](https://github.com)** for packaging models and dependencies into standardized, versioned Bento artifacts ready for production inference.
-
-**Frameworks for building custom systems**: Combine **MLflow Model Registry** or **Kubeflow Model Registry** (metadata & lifecycle) with **KitOps + Harbor** (OCI packaging, signing & scanning), **DVC** (Git-linked dataset/weight versioning), and **MinIO** (high-speed S3 storage) for a complete self-hosted AI model & artifact registry.
-
-## How to Contribute
-
-1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
-
-Star the repo if you find it useful!
-
-## Disclaimer
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-- Model registries should enforce strict access controls, cryptographic signature verification, and static serialization scanning (such as SafeTensors policies) before promoting artifacts to production.
-- Self-hosted open-source solutions require proper storage redundancy, backup policies, and network security.
-
----
-
-**Made for MLOps engineers, AI platform architects, data scientists, and open-source builders.**  
+## Top AI Model & Artifact Registry Ecosystem
+
+
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+
+*Focused on AI Model Registries, Artifact Versioning, OCI Model Distribution, Lineage Tracking & MLOps Governance*  
+
+**Last updated: January 2027**
+
+
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Model & Artifact Registries**. These tools centralize storage, versioning, metadata lineage, lifecycle stage transitions (Staging/Production), cryptographic signing, and high-speed distribution for machine learning models, LLM weights, datasets, and MCP/agent artifacts.
+
+
+
+**Examples** include JFrog AI Asset Registries, Hugging Face Hub, Weights & Biases Registry, MLflow Model Registry, Databricks Unity Catalog, AWS SageMaker Model Registry, Vertex AI Model Registry, Neptune.ai, Comet ML, and ClearML (the category leaders). 
+
+
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, OCI-compliant model packaging, Git-like large artifact versioning, automated promotion gates, and Kubernetes-native model registries — ideal for MLOps engineers, AI platform architects, and data science teams.
+
+
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+
+
+## Table of Contents
+
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+
+- [Open-Source GitHub Projects](#open-source-github-projects)
+
+- [How to Contribute](#how-to-contribute)
+
+- [Disclaimer](#disclaimer)
+
+
+
+## SaaS/Hosted Platforms
+
+
+
+- **[JFrog AI Asset Registries (Artifactory)](https://jfrog.com)**  
+
+  Enterprise binary and AI asset registry offering Hugging Face-compatible model repositories, security scanning, curation policies, and unified software/ML artifact governance.
+
+
+
+- **[Hugging Face Hub](https://huggingface.co)**  
+
+  Leading collaborative AI platform and model/dataset registry hosting hundreds of thousands of open-weight models, SafeTensors repositories, model cards, and inference endpoints.
+
+
+
+- **[Weights & Biases Registry](https://wandb.ai)**  
+
+  Centralized enterprise model and artifact registry connecting experiment runs, dataset lineage, evaluation benchmarks, and automated webhook promotion workflows.
+
+
+
+- **[Databricks Unity Catalog](https://databricks.com)**  
+
+  Unified governance solution for data and AI providing cross-workspace model registration, fine-grained RBAC, lineage tracking, and alias-based model deployment.
+
+
+
+- **[AWS SageMaker Model Registry](https://amazon.com)**  
+
+  Managed cloud model catalog enabling teams to version models, track training metadata, manage approval statuses, and automate CI/CD deployment pipelines on AWS.
+
+
+
+- **[Google Cloud Vertex AI Model Registry](https://google.com)**  
+
+  Central repository for managing the lifecycle of ML and custom foundation models on GCP with version control, alias tagging, and direct endpoint deployment.
+
+
+
+- **[Neptune.ai](https://neptune.ai)**  
+
+  Metadata store and model registry built for foundation model and ML teams to track massive training runs, compare checkpoints, and manage model metadata at scale.
+
+
+
+- **[Comet ML](https://comet.com)**  
+
+  Enterprise MLOps and LLMOps platform featuring a central model registry with version lineage, experiment comparison, production monitoring, and automated stage transitions.
+
+
+
+- **[ClearML Enterprise](https://clear.ml)**  
+
+  End-to-end MLOps suite combining experiment orchestration, data versioning, and a searchable model repository for hybrid and on-premises AI infrastructure.
+
+
+
+- **[Azure Machine Learning Model Registry](https://microsoft.com)**  
+
+  Cloud-native enterprise registry supporting cross-workspace model sharing, MLflow integration, responsible AI scorecards, and managed online/batch endpoints.
+
+
+
+## Open-Source GitHub Projects
+
+
+
+- **[MLflow Model Registry](https://github.com)**  
+
+  Industry-standard open-source MLOps platform providing a centralized model store, APIs, and UI for model versioning, alias management, lineage tracking, and GenAI prompt/agent registries.
+
+
+
+- **[Kubeflow Model Registry](https://github.com)**  
+
+  Kubernetes-native open-source metadata and artifact registry designed to bridge model experimentation and production serving across KServe, Triton, and Kubeflow Pipelines.
+
+
+
+- **[Harbor](https://github.com)**  
+
+  CNCF graduated open-source OCI registry supporting AI/ML model artifacts, Cosign cryptographic signing, Trivy vulnerability scanning, and multi-site replication.
+
+
+
+- **[KitOps (ModelKits)](https://github.com)**  
+
+  Open-source OCI-compliant packaging and versioning standard (ModelKits) that bundles model weights, datasets, code, and configurations into tamper-evident artifacts stored in any container registry.
+
+
+
+- **[CNCF ModelPack](https://github.com)**  
+
+  Open-source OCI artifact specification and tooling developed under Cloud Native AI to standardize packaging, distribution, and layer deduplication of large LLM weights.
+
+
+
+- **[DVC (Data Version Control)](https://github.com)**  
+
+  Git-native open-source versioning system for large ML models, datasets, and pipelines backed by S3, GCS, Azure Blob, or local storage with reproducible experiments.
+
+
+
+- **[LakeFS](https://github.com)**  
+
+  Open-source Git-like version control layer over object storage enabling atomic branching, committing, tagging, and rollback for massive training datasets and model checkpoints.
+
+
+
+- **[ClearML (Open-Source)](https://github.com)**  
+
+  Self-hosted open-source MLOps platform offering automatic model tracking, artifact storage, dataset versioning, and remote execution agents.
+
+
+
+- **[Aim](https://github.com)**  
+
+  Fast, open-source AI metadata and artifact explorer engineered to track, compare, and query thousands of training runs, checkpoints, and system metrics.
+
+
+
+- **[DagsHub](https://github.com)**  
+
+  Open-source-friendly MLOps platform built on Git, DVC, and MLflow providing unified hosting and visualization for code, datasets, and model registries.
+
+
+
+- **[ModelDB (Verta)](https://github.com)**  
+
+  Open-source machine learning model versioning, metadata, and experiment management system built to log and query model artifacts across training frameworks.
+
+
+
+- **[ZenML](https://github.com)**  
+
+  Extensible open-source MLOps and LLMOps framework featuring built-in artifact stores, lineage tracking, and native integrations with MLflow, AWS, GCP, and Hugging Face registries.
+
+
+
+- **[Hugging Face huggingface_hub](https://github.com)**  
+
+  Official open-source Python client and CLI for programmatic model downloading, uploading, commit-level versioning, and cache management.
+
+
+
+- **[Ollama Registry / Library](https://github.com)**  
+
+  Open-source local LLM runtime and OCI-inspired model distribution framework enabling reproducible Modelfile packaging, pulling, and self-hosted registry serving.
+
+
+
+- **[ORAS (OCI Registry As Storage)](https://github.com)**  
+
+  CNCF open-source CLI and SDKs for pushing, pulling, and managing arbitrary AI model weights and non-container artifacts inside standard OCI registries.
+
+
+
+- **[Pachyderm](https://github.com)**  
+
+  Open-source data-centric pipeline and artifact versioning platform providing immutable data lineage from raw ingestion through trained model output.
+
+
+
+### Additional Strong Open-Source Options
+
+
+
+- **[Git LFS (Large File Storage)](https://github.com)** for versioning large binary model weights and checkpoints directly inside Git repositories.
+
+- **[MinIO](https://github.com)** for high-performance self-hosted S3-compatible object storage backing MLflow, DVC, and Kubeflow artifact stores.
+
+- **[Zot Registry](https://github.com)** for a lightweight, vendor-neutral OCI-native registry ideal for storing ModelKits and LLM weights.
+
+- **[Sigstore Model Transparency](https://github.com)** for cryptographic signing and provenance verification of stored model artifacts.
+
+- **[BentoML](https://github.com)** for packaging models and dependencies into standardized, versioned Bento artifacts ready for production inference.
+
+
+
+**Frameworks for building custom systems**: Combine **MLflow Model Registry** or **Kubeflow Model Registry** (metadata & lifecycle) with **KitOps + Harbor** (OCI packaging, signing & scanning), **DVC** (Git-linked dataset/weight versioning), and **MinIO** (high-speed S3 storage) for a complete self-hosted AI model & artifact registry.
+
+
+
+## How to Contribute
+
+
+
+1. Fork the repo.
+
+2. Add/edit entries in `README.md` (follow existing format).
+
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+
+4. Submit PR with a short explanation.
+
+
+
+Star the repo if you find it useful!
+
+
+
+## Disclaimer
+
+
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+
+- Model registries should enforce strict access controls, cryptographic signature verification, and static serialization scanning (such as SafeTensors policies) before promoting artifacts to production.
+
+- Self-hosted open-source solutions require proper storage redundancy, backup policies, and network security.
+
+
+
+---
+
+
+
+**Made for MLOps engineers, AI platform architects, data scientists, and open-source builders.**  
+
 Let's make AI model management more reproducible, governed, and open.
