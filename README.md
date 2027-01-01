@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global MLOps and AI model/artifact registry market is estimated at **$2.5B–$4.0B+** (projected to exceed **$15B+ by 2030** as enterprise GenAI and agentic workloads scale). The sector is **moderately fragmented**: hyperscalers (AWS, Google Cloud, Azure) and data platforms (Databricks) bundle registries into cloud ecosystems, while specialized platforms (Hugging Face, JFrog, Weights & Biases) compete on open-weight distribution, security governance, and experiment-to-production lineage.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier Limit | Company Size (Revenue / Valuation) |
