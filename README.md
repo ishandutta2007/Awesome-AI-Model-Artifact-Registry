@@ -16,21 +16,21 @@ This repository tracks leading **SaaS AI model registries** and **open-source mo
 
 Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global MLOps and AI model/artifact registry market is estimated at **$2.5B–$4.0B+** (projected to exceed **$15B+ by 2030** as enterprise GenAI and agentic workloads scale). The sector is **moderately fragmented**: hyperscalers (AWS, Google Cloud, Azure) and data platforms (Databricks) bundle registries into cloud ecosystems, while specialized platforms (Hugging Face, JFrog, Weights & Biases) compete on open-weight distribution, security governance, and experiment-to-production lineage.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -46,7 +46,7 @@ The global MLOps and AI model/artifact registry market is estimated at **$2.5B�
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Ollama Registry / Library](https://github.com/ollama/ollama)** [![GitHub stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
   Open-source local LLM runtime and OCI-inspired model distribution framework enabling reproducible Modelfile packaging, pulling, and self-hosted registry serving.
@@ -117,7 +117,7 @@ The global MLOps and AI model/artifact registry market is estimated at **$2.5B�
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -135,7 +135,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
