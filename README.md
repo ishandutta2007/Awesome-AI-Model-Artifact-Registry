@@ -1,41 +1,25 @@
-# Awesome-AI-Model-Artifact-Registry
+# Awesome AI Model & Artifact Registry
 
-## Top AI Model & Artifact Registry Ecosystem
+## Curated MLOps Model Registry, OCI Distribution & Artifact Versioning Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on AI Model Registries, Artifact Versioning, OCI Model Distribution, Lineage Tracking & MLOps Governance*  
-
+**A Comprehensive Directory of SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on AI Model Registries, LLM Weight Versioning, OCI Model Packaging, Lineage Tracking & MLOps Governance*  
 **Last updated: January 2027**
 
+This repository tracks leading **SaaS AI model registries** and **open-source model/artifact registry projects** for machine learning and generative AI teams. These platforms centralize model storage, semantic versioning, dataset-to-model lineage, lifecycle stage transitions (`Staging` / `Production`), cryptographic signing, and high-speed OCI distribution for ML models, LLM weights, datasets, and MCP/agent artifacts.
 
+**Category leaders** include Azure ML, Vertex AI, AWS SageMaker, Databricks Unity Catalog, Hugging Face Hub, JFrog AI Asset Registries, Weights & Biases, Comet ML, and ClearML.
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Model & Artifact Registries**. These tools centralize storage, versioning, metadata lineage, lifecycle stage transitions (Staging/Production), cryptographic signing, and high-speed distribution for machine learning models, LLM weights, datasets, and MCP/agent artifacts.
+**Open-source & self-hosted focus**: Compare every major active project for self-hosted model registries, OCI-compliant model packaging (ModelKits, ORAS, Harbor), Git-like large artifact versioning (DVC, lakeFS, Git LFS), and Kubernetes-native MLOps registries.
 
-
-
-**Examples** include JFrog AI Asset Registries, Hugging Face Hub, Weights & Biases Registry, MLflow Model Registry, Databricks Unity Catalog, AWS SageMaker Model Registry, Vertex AI Model Registry, Neptune.ai, Comet ML, and ClearML (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, OCI-compliant model packaging, Git-like large artifact versioning, automated promotion gates, and Kubernetes-native model registries — ideal for MLOps engineers, AI platform architects, and data science teams.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
 ## Table of Contents
 
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
 - [SaaS/Hosted Platforms](#saashosted-platforms)
-
 - [Open-Source GitHub Projects](#open-source-github-projects)
-
 - [How to Contribute](#how-to-contribute)
-
 - [Disclaimer](#disclaimer)
 
 
